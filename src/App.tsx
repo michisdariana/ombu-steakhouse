@@ -2,6 +2,7 @@ import { BrowserRouter } from "react-router-dom";
 import { AppRoutes } from "./router";
 import { I18nextProvider } from "react-i18next";
 import i18n from "./i18n";
+import { Analytics } from "@vercel/analytics/react";
 
 
 function App() {
@@ -10,6 +11,10 @@ function App() {
       <BrowserRouter basename={__BASE_PATH__}>
         <AppRoutes />
       </BrowserRouter>
+<BrowserRouter basename={__BASE_PATH__}>
+  <AppRoutes />
+  <Analytics />
+</BrowserRouter>
     </I18nextProvider>
   );
 }

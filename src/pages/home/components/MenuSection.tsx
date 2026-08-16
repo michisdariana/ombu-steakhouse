@@ -125,7 +125,7 @@ export default function MenuSection() {
 
             <div className="flex flex-col items-center gap-6">
               <a
-                href="https://storage.readdy-site.link/project_files/6e4392dc-6a34-43b1-85a6-df51a40e1f8b/d877ba20-9b61-4341-a03e-d9fcc08bd7db_Carta-Final.pdf"
+                href="/menu-ombu.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-400 text-foreground-50 px-10 py-4 rounded-md text-sm font-medium tracking-wide transition-all duration-300 whitespace-nowrap cursor-pointer group hover:scale-[1.02] btn-premium"
@@ -134,6 +134,16 @@ export default function MenuSection() {
                 Ver Menú
                 <i className="ri-arrow-right-up-line w-4 h-4 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
               </a>
+<a
+  href="/menu-infantil-ombu.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-400 text-foreground-50 px-10 py-4 rounded-md text-sm font-medium tracking-wide transition-all duration-300 whitespace-nowrap cursor-pointer group hover:scale-[1.02] btn-premium"
+>
+  <i className="ri-file-text-line w-4 h-4 flex items-center justify-center"></i>
+  Ver Menú Infantil
+  <i className="ri-arrow-right-up-line w-4 h-4 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+</a>
             </div>
 
             <div className="mt-16">

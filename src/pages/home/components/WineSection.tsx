@@ -63,9 +63,9 @@ export default function WineSection() {
               <p className="text-foreground-300 text-sm md:text-base leading-relaxed max-w-md mb-10">
                 Una selección de vinos y licores elegida para acompañar cada momento de la experiencia. Etiquetas nacionales e internacionales que complementan nuestra cocina y enriquecen cada visita.
               </p>
-
+<div className="flex flex-col items-center gap-3">
               <a
-                href="https://storage.readdy-site.link/project_files/6e4392dc-6a34-43b1-85a6-df51a40e1f8b/1b639c24-723f-4b99-bf7b-dfbc6e1e0d71_Carta-Vinos.pdf"
+                href="/carta-vinos-ombu.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-400 text-foreground-50 px-10 py-4 rounded-md text-sm font-medium tracking-wide transition-all duration-300 whitespace-nowrap cursor-pointer group hover:scale-[1.02] btn-premium"
@@ -73,7 +73,29 @@ export default function WineSection() {
                 <i className="ri-goblet-line w-4 h-4 flex items-center justify-center"></i>
                 Ver Carta de Vinos
                 <i className="ri-arrow-right-up-line w-4 h-4 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
-              </a>
+              </a> <a
+  href="/copas-vino-ombu.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-400 text-foreground-50 px-10 py-4 rounded-md text-sm font-medium tracking-wide transition-all duration-300 whitespace-nowrap cursor-pointer group hover:scale-[1.02] btn-premium"
+>
+  <i className="ri-goblet-line w-4 h-4 flex items-center justify-center"></i>
+  Ver Copas de Vino
+  <i className="ri-arrow-right-up-line w-4 h-4 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+</a>
+
+<a
+  href="/cocteleria-ombu.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-400 text-foreground-50 px-10 py-4 rounded-md text-sm font-medium tracking-wide transition-all duration-300 whitespace-nowrap cursor-pointer group hover:scale-[1.02] btn-premium"
+>
+  <i className="ri-goblet-line w-4 h-4 flex items-center justify-center"></i>
+  Ver Coctelería
+  <i className="ri-arrow-right-up-line w-4 h-4 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+</a>
+
+</div>
             </div>
           </RevealOnScroll>
 
