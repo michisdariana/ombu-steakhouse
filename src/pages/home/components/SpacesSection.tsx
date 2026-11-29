@@ -10,7 +10,7 @@ const spaces = [
   {
     title: 'Barra',
     subtitle: 'Encuentro, espera y maridaje',
-    description: 'Un espacio vivo pensado para el ritual previo. Perfecto para una copa antes de la mesa, un encuentro breve o una experiencia completa de maridaje. La barra es el punto donde la energía del restaurante se concentra.',
+        description: 'Un espacio destinado a la recepción y preparación de nuestra coctelería. Aquí nuestro equipo da forma a cada creación, cuidando cada detalle antes de llevarla hasta tu mesa.',
     image: 'https://storage.readdy-site.link/project_files/6e4392dc-6a34-43b1-85a6-df51a40e1f8b/b74edad1-7522-43de-ac32-f48d8d559392_compressed_Acabado.webp',
   },
   {

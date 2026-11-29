@@ -33,13 +33,18 @@ export default function Footer() {
           <div className="md:col-span-3">
             <h4 className="text-foreground-50 text-xs tracking-[0.15em] uppercase mb-4">Horario</h4>
             <div className="flex flex-col gap-2 text-sm text-foreground-50/50">
-              <p className="whitespace-nowrap">
-                <span className="text-foreground-50/70">Comidas y cenas</span><br />
-                1:00 PM — 1:00 AM
-              </p>
-              <p className="text-foreground-50/30 text-xs mt-1 whitespace-nowrap">
-                Todos los días
-              </p>
+            <p>
+  <span className="text-foreground-50/70">Domingo, martes y miércoles</span><br />
+  1:00 PM – 10:00 PM
+</p>
+<p>
+  <span className="text-foreground-50/70">Jueves, viernes y sábado</span><br />
+  1:00 PM – 1:00 AM
+</p>
+<p>
+  <span className="text-foreground-50/70">Lunes</span><br />
+  Cerrado
+</p> 
             </div>
           </div>
 
